@@ -15,7 +15,8 @@ Downloads: [CurseForge](https://www.curseforge.com/members/00theblackwolf00/proj
 | Pocket Workshop | Portable utility blocks (crafting table, furnaces, chests, anvil, enchanting table, jukebox and more) you can use without placing them |
 | Portable Crafting Table | A crafting table you can open from your inventory |
 | Four Elemental Swords | Fire, Water, Air and Earth swords, plus the Sword of the Gods |
-| Elemental Arsenal (formerly Elemental Power) | Weapons and armor of eight elements with 28 reactions, shrines, guardians and a dimension of their own. [Full guide](https://blackwolf00.github.io/BlackWolf-Mods/elemental-arsenal/) |
+| Elemental Arsenal | Weapons and armor of eight elements with 28 reactions, shrines, guardians and a dimension of their own. [Full guide](https://blackwolf00.github.io/BlackWolf-Mods/elemental-arsenal/) |
+| Elemental Power | The older mod with four elemental sets of armor and elemental weapons, up to Minecraft 1.19.3 |
 | Tools Of Obsidian | Obsidian tools, weapons and armor |
 | One Punch Man | Gives you the power and invincibility of Saitama, from One Punch Man |
 | Tablets | Edible pills for every potion effect, in five strengths: eat them or feed them to mobs |
