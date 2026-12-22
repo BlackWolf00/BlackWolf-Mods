@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dowsing Rods guide</title>
-<meta name="description" content="Player guide for the Minecraft mod Dowsing Rods: what each of the six rods does, which ores they find, how to read the message, how to choose an ore, every recipe and the config. In English and Italian.">
+<title>Blackwolf's Dowsing Rods guide</title>
+<meta name="description" content="Player guide for the Minecraft mod Blackwolf's Dowsing Rods: what each of the six rods does, which ores they find, how to read the message, how to choose an ore, every recipe and the config. In English and Italian.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Figtree:wght@400;600;700&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#191b1f;--panel:#24272d;--deep:#101215;--ink:#eef0f2;--dim:#b4bac3;--line:#3a3f48;
@@ -67,7 +67,7 @@ footer{padding:24px max(5vw,16px,(100% - 1240px)/2) 40px;color:var(--dim);backgr
 @media(max-width:700px){.rods{grid-template-columns:repeat(3,1fr)}.rods img{width:88px}
 #ores td,#conf td{display:block;width:auto!important;padding-right:0}#ores td:first-child,#conf td:first-child{border:0;padding-bottom:0}}
 </style></head><body>
-<header><div><div><h1>Dowsing Rods</h1><p class="dim" data-t="sub"></p></div>
+<header><div><div><h1>Blackwolf's Dowsing Rods</h1><p class="dim" data-t="sub"></p></div>
 <div class="lang"><button id="en" type="button">English</button><button id="it" type="button">Italiano</button></div></div></header>
 <div class="rods" id="rods"></div>
 <nav id="nav"></nav>
@@ -161,7 +161,7 @@ b=`<div class="rn">${st}</div><div class="smith">${q.map((c,j)=>`<div><div class
 return`<div id="r_${r.id}"><h3>${pic(r.id)}${FULL[i][L]}</h3>${b}</div>`}).join('');
 $('p_conf').innerHTML=n('The numbers on this page are the starting ones. They are in <code>config/dowsingrods-common.toml</code>, and <code>/dowsingrods reload</code> loads your changes without restarting (only the uses need a restart).','I numeri di questa pagina sono quelli di partenza. Stanno in <code>config/dowsingrods-common.toml</code>, e <code>/dowsingrods reload</code> carica le modifiche senza riavviare (solo gli usi vogliono un riavvio).');
 $('conf').innerHTML=(L?[['Ogni bastone','raggio, usi, attesa e minerale più duro che trova'],['Cosa sa fare','direzione, nome, quantità, scelta del minerale, quanti contorni e per quanti secondi'],['Bastoni speciali','<code>only_ores</code> e <code>never_ores</code>: per esempio un bastone che trova solo diamanti'],['Minerali','blocchi da aggiungere, anche se non sono minerali (generatori, ametista), minerali da ignorare e colore di ognuno'],['Regole','suoni, avviso quando i minerali sono troppo duri, usura anche quando non trova niente']]:[['Each rod','range, uses, waiting time and the hardest ore it finds'],['What it can do','direction, name, counts, choosing an ore, how many outlines and for how many seconds'],['Special rods','<code>only_ores</code> and <code>never_ores</code>: for example a rod that finds only diamonds'],['Ores','blocks to add, even if they are not ores (spawners, amethyst), ores to ignore and the color of each one'],['Rules','sounds, the hint when the ores are too hard, wear even when nothing is found']]).map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
-$('foot').innerHTML=n('Dowsing Rods by BlackWolf00. Found a bug or have an idea?','Dowsing Rods di BlackWolf00. Hai trovato un bug o hai un\'idea?')+` <a href="https://github.com/BlackWolf00/BlackWolf-Mods/issues/new/choose">${n('Write it here','Scrivilo qui')}</a>.`;
+$('foot').innerHTML=n('Found a bug or have an idea?','Hai trovato un bug o hai un\'idea?')+` <a href="https://github.com/BlackWolf00/BlackWolf-Mods/issues/new/choose">${n('Write it here','Scrivilo qui')}</a>.`;
 sim()};
 for(const[i,v]of[['en',0],['it',1]])$(i).addEventListener('click',()=>{L=v;try{localStorage.setItem('lang',v?'it':'en')}catch(e){}draw()});
 $('pr').addEventListener('click',e=>{const b=e.target.closest('button');if(b){rod=+b.dataset.i;sim();$('pr').children[rod].focus()}});
